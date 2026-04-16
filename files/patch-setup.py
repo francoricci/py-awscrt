@@ -1,4 +1,4 @@
---- setup.py.orig	2025-08-12 19:03:48 UTC
+--- setup.py.orig	2026-04-13 15:10:27 UTC
 +++ setup.py
 @@ -11,7 +11,10 @@ import sysconfig
  import subprocess
@@ -12,7 +12,7 @@
  
  if sys.platform == 'win32':
      # distutils is deprecated in Python 3.10 and removed in 3.12. However, it still works because Python defines a compatibility interface as long as setuptools is installed.
-@@ -435,7 +438,7 @@ def awscrt_ext():
+@@ -480,7 +483,7 @@ def awscrt_ext():
              # So it's simpler to link them in statically and have less runtime dependencies.
              #
              # Don't apply this trick to dependencies that are always on the OS (e.g. librt)
